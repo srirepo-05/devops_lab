@@ -1,0 +1,3 @@
+Initial bugfix for search
+Add error handling to search
+Refactor search function for performance
